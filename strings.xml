@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Script2Video Pro</string>
+    <string name="home_title">Auto Script Video Maker</string>
+    <string name="create_video">Create Video</string>
+    <string name="enter_script">Enter your script</string>
+    <string name="next">Next</string>
+    <string name="select_duration">Select Duration (5–15 min)</string>
+    <string name="watch_ad_to_unlock">Watch Rewarded Ad to Unlock Rendering</string>
+    <string name="render_video">Render Video</string>
+    <string name="rendering_in_progress">Rendering in progress</string>
+    <string name="export_share">Export / Share</string>
+    <string name="premium">Go Premium</string>
+    <string name="settings">Settings</string>
+</resources>
